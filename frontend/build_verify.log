@@ -1,0 +1,657 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+node.exe : ΓÜá The 
+"middleware" file convention 
+is deprecated. Please use 
+"proxy" instead. Learn more: ht
+tps://nextjs.org/docs/messages/
+middleware-to-proxy
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (ΓÜá The "mi  
+  ddle...leware-to-proxy:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+  Creating an optimized production build ...
+Error: Could not resolve value 
+for theme function: `theme(colo
+rs.primary.DEFAULT)`. Consider 
+checking if the path is 
+correct or provide a fallback 
+value to silence this error.
+    [2m[at Object.po [as 
+theme] (C:\Users\premnarvekar\D
+ownloads\Gravix\Code\frontend\n
+ode_modules\tailwindcss\dist\li
+b.js:13:4834)][0m
+    [2m[at C:\Users\premnarvek
+ar\Downloads\Gravix\Code\fronte
+nd\node_modules\tailwindcss\dis
+t\lib.js:13:5515][0m
+    [2m[at Rr (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:3:1718)][0m
+    [2m[at _ (C:\Users\premnar
+vekar\Downloads\Gravix\Code\fro
+ntend\node_modules\tailwindcss\
+dist\lib.js:3:1377)][0m
+    [2m[at ei (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:13:5407)][0m
+    [2m[at C:\Users\premnarvek
+ar\Downloads\Gravix\Code\fronte
+nd\node_modules\tailwindcss\dis
+t\lib.js:13:5179][0m
+    [2m[at Rr (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:3:1718)][0m
+    [2m[at _ (C:\Users\premnar
+vekar\Downloads\Gravix\Code\fro
+ntend\node_modules\tailwindcss\
+dist\lib.js:3:1377)][0m
+    [2m[at Fe (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:13:5104)][0m
+    [2m[at un (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:38:283)][0m
+
+> Build error occurred
+Error: Turbopack build failed 
+with 7 errors:
+./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:
+\Users\premnarvekar\Downloads\G
+ravix\Code\frontend\src\app\glo
+bals.css:1:1: Could not 
+resolve value for theme 
+function: `theme(colors.primary
+.DEFAULT)`. Consider checking 
+if the path is correct or 
+provide a fallback value to 
+silence this error.
+    at Input.error (node_module
+s/postcss/lib/input.js:135:16) 
+[C:\Users\premnarvekar\Download
+s\Gravix\Code\frontend\.next\bu
+ild\chunks\node_modules_fe693df
+6._.js:4651:22]
+    at Root.error (node_modules
+/postcss/lib/node.js:146:32) [C
+:\Users\premnarvekar\Downloads\
+Gravix\Code\frontend\.next\buil
+d\chunks\node_modules_fe693df6.
+_.js:928:38]
+    [at Object.Once (C:\Users\p
+remnarvekar\Downloads\Gravix\Co
+de\frontend\node_modules\@tailw
+indcss\postcss\dist\index.js:10
+:6911)]
+    [at process.processTicksAnd
+Rejections (node:internal/proce
+ss/task_queues:105:5)]
+    at async 
+LazyResult.runAsync (node_modul
+es/postcss/lib/lazy-result.js:2
+93:11) [C:\Users\premnarvekar\D
+ownloads\Gravix\Code\frontend\.
+next\build\chunks\node_modules_
+fe693df6._.js:6206:21]
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\.next\build\chunks
+\[root-of-the-server]__51225daf
+._.js:146:36]
+    at async run (turbopack:///
+[turbopack-node]/ipc/evaluate.t
+s:92:23) [C:\Users\premnarvekar
+\Downloads\Gravix\Code\frontend
+\.next\build\chunks\[root-of-th
+e-server]__974941ed._.js:443:31
+]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css 
+[Client Component Browser]
+    ./src/app/layout.tsx 
+[Server Component]
+
+
+./src/app/activity/page.tsx:9:1
+Export default doesn't exist 
+in target module
+[0m [90m  7 |[39m 
+[36mimport[39m { useTracker 
+} [36mfrom[39m [32m'@/hooks/
+useTracker'[39m[33m;[39m
+ [90m  8 |[39m 
+[36mimport[39m { 
+useAuthStore } [36mfrom[39m 
+[32m'@/store/authStore'[39m[3
+3m;[39m
+[31m[1m>[22m[39m[90m  9 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m
+ [90m 10 |[39m 
+[36mimport[39m 
+[33mMapWrapper[39m 
+[36mfrom[39m [32m'@/componen
+ts/activity/MapWrapper'[39m[3
+3m;[39m
+ [90m 11 |[39m 
+[36mimport[39m { 
+[33mButton[39m } 
+[36mfrom[39m [32m'@/componen
+ts/ui/button'[39m[33m;[39m
+ [90m 12 |[39m 
+[36mimport[39m { 
+formatDuration } 
+[36mfrom[39m [32m'@/lib/help
+ers'[39m[33m;[39m[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-client] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    
+./src/app/activity/page.tsx 
+[Client Component Browser]
+    
+./src/app/activity/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    
+./src/app/activity/page.tsx 
+[Client Component SSR]
+    
+./src/app/activity/page.tsx 
+[Server Component]
+
+
+./src/app/activity/page.tsx:9:1
+Export default doesn't exist 
+in target module
+[0m [90m  7 |[39m 
+[36mimport[39m { useTracker 
+} [36mfrom[39m [32m'@/hooks/
+useTracker'[39m[33m;[39m
+ [90m  8 |[39m 
+[36mimport[39m { 
+useAuthStore } [36mfrom[39m 
+[32m'@/store/authStore'[39m[3
+3m;[39m
+[31m[1m>[22m[39m[90m  9 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m    |[39m [31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m[31m[1m^[2
+2m[39m[31m[1m^[22m[39m[31
+m[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m
+ [90m 10 |[39m 
+[36mimport[39m 
+[33mMapWrapper[39m 
+[36mfrom[39m [32m'@/componen
+ts/activity/MapWrapper'[39m[3
+3m;[39m
+ [90m 11 |[39m 
+[36mimport[39m { 
+[33mButton[39m } 
+[36mfrom[39m [32m'@/componen
+ts/ui/button'[39m[33m;[39m
+ [90m 12 |[39m 
+[36mimport[39m { 
+formatDuration } 
+[36mfrom[39m [32m'@/lib/help
+ers'[39m[33m;[39m[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-ssr] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    
+./src/app/activity/page.tsx 
+[Client Component Browser]
+    
+./src/app/activity/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    
+./src/app/activity/page.tsx 
+[Client Component SSR]
+    
+./src/app/activity/page.tsx 
+[Server Component]
+
+
+./src/components/dashboard/AIIn
+sightCard.tsx:6:1
+Export default doesn't exist 
+in target module
+[0m [90m 4 |[39m 
+[36mimport[39m { 
+motion[33m,[39m 
+[33mAnimatePresence[39m } 
+[36mfrom[39m [32m'framer-mot
+ion'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m { 
+[33mSparkles[39m[33m,[39m 
+[33mArrowRight[39m[33m,[39m 
+[33mBrain[39m[33m,[39m 
+[33mTrendingUp[39m } 
+[36mfrom[39m [32m'lucide-rea
+ct'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m
+ [90m 7 |[39m 
+[36mimport[39m { 
+[33mButton[39m } 
+[36mfrom[39m [32m'@/componen
+ts/ui/button'[39m[33m;[39m
+ [90m 8 |[39m
+ [90m 9 |[39m 
+[36mexport[39m 
+[36mdefault[39m 
+[36mfunction[39m 
+[33mAIInsightCard[39m() {[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-client] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/dashboard/
+AIInsightCard.tsx [Client 
+Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./src/components/dashboard/
+AIInsightCard.tsx [Client 
+Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+
+./src/components/dashboard/AIIn
+sightCard.tsx:6:1
+Export default doesn't exist 
+in target module
+[0m [90m 4 |[39m 
+[36mimport[39m { 
+motion[33m,[39m 
+[33mAnimatePresence[39m } 
+[36mfrom[39m [32m'framer-mot
+ion'[39m[33m;[39m
+ [90m 5 |[39m 
+[36mimport[39m { 
+[33mSparkles[39m[33m,[39m 
+[33mArrowRight[39m[33m,[39m 
+[33mBrain[39m[33m,[39m 
+[33mTrendingUp[39m } 
+[36mfrom[39m [32m'lucide-rea
+ct'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 6 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m
+ [90m 7 |[39m 
+[36mimport[39m { 
+[33mButton[39m } 
+[36mfrom[39m [32m'@/componen
+ts/ui/button'[39m[33m;[39m
+ [90m 8 |[39m
+ [90m 9 |[39m 
+[36mexport[39m 
+[36mdefault[39m 
+[36mfunction[39m 
+[33mAIInsightCard[39m() {[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-ssr] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/dashboard/
+AIInsightCard.tsx [Client 
+Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./src/components/dashboard/
+AIInsightCard.tsx [Client 
+Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+
+./src/hooks/useActivityStats.ts
+:2:1
+Export default doesn't exist 
+in target module
+[0m [90m 1 |[39m 
+[36mimport[39m { useQuery } 
+[36mfrom[39m [32m'@tanstack/
+react-query'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m 
+[36mexport[39m 
+[36minterface[39m 
+[33mDailyActivityStats[39m {
+ [90m 5 |[39m     
+steps[33m:[39m 
+number[33m;[39m[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-client] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/hooks/useActivityStat
+s.ts [Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./src/hooks/useActivityStat
+s.ts [Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+
+./src/hooks/useActivityStats.ts
+:2:1
+Export default doesn't exist 
+in target module
+[0m [90m 1 |[39m 
+[36mimport[39m { useQuery } 
+[36mfrom[39m [32m'@tanstack/
+react-query'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 2 
+|[39m [36mimport[39m api 
+[36mfrom[39m [32m'@/lib/api'
+[39m[33m;[39m
+ [90m   |[39m [31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m[
+39m[31m[1m^[22m[39m[31m[1
+m^[22m[39m[31m[1m^[22m[39
+m[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^[
+22m[39m[31m[1m^[22m[39m[3
+1m[1m^[22m[39m[31m[1m^[22
+m[39m[31m[1m^[22m[39m[31m
+[1m^[22m[39m[31m[1m^[22m
+[39m[31m[1m^[22m[39m[31m[
+1m^[22m[39m[31m[1m^[22m[3
+9m[31m[1m^[22m[39m[31m[1m
+^[22m[39m[31m[1m^[22m[39m
+[31m[1m^[22m[39m[31m[1m^
+[22m[39m[31m[1m^[22m[39m[
+31m[1m^[22m[39m
+ [90m 3 |[39m
+ [90m 4 |[39m 
+[36mexport[39m 
+[36minterface[39m 
+[33mDailyActivityStats[39m {
+ [90m 5 |[39m     
+steps[33m:[39m 
+number[33m;[39m[0m
+
+The export default was not 
+found in module 
+[project]/src/lib/api.ts 
+[app-ssr] (ecmascript).
+Did you mean to import 
+workoutApi?
+All exports of the module are 
+statically known (It doesn't 
+have dynamic exports). So it's 
+known statically that the 
+requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/hooks/useActivityStat
+s.ts [Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Client Component Browser]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./src/hooks/useActivityStat
+s.ts [Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Client Component SSR]
+    
+./src/app/dashboard/page.tsx 
+[Server Component]
+
+
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\.next\build\chunks
+\[root-of-the-server]__51225daf
+._.js:146:36])
+    at async run (turbopack:///
+[turbopack-node]/ipc/evaluate.t
+s:92:23) [C:\Users\premnarvekar
+\Downloads\Gravix\Code\frontend
+\.next\build\chunks\[root-of-th
+e-server]__974941ed._.js:443:31
+])
+    at <unknown> (./src/app/act
+ivity/page.tsx:9:1)
+    at <unknown> (./src/app/act
+ivity/page.tsx:9:1)
+    at <unknown> (./src/compone
+nts/dashboard/AIInsightCard.tsx
+:6:1)
+    at <unknown> (./src/compone
+nts/dashboard/AIInsightCard.tsx
+:6:1)
+    at <unknown> (./src/hooks/u
+seActivityStats.ts:2:1)
+    at <unknown> (./src/hooks/u
+seActivityStats.ts:2:1)

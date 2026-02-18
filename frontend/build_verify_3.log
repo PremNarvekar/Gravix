@@ -1,0 +1,155 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+node.exe : ΓÜá The 
+"middleware" file convention 
+is deprecated. Please use 
+"proxy" instead. Learn more: ht
+tps://nextjs.org/docs/messages/
+middleware-to-proxy
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (ΓÜá The "mi  
+  ddle...leware-to-proxy:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+  Creating an optimized production build ...
+Error: Cannot apply unknown 
+utility class `bg-background`. 
+Are you using CSS modules or 
+similar and missing 
+`@reference`? https://tailwindc
+ss.com/docs/functions-and-direc
+tives#reference-directive
+    [2m[at onInvalidCandidate 
+(C:\Users\premnarvekar\Download
+s\Gravix\Code\frontend\node_mod
+ules\tailwindcss\dist\lib.js:21
+:1314)][0m
+    [2m[at Te (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:16:36652)][0m
+    [2m[at C:\Users\premnarvek
+ar\Downloads\Gravix\Code\fronte
+nd\node_modules\tailwindcss\dis
+t\lib.js:21:355][0m
+    [2m[at Rr (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:3:1718)][0m
+    [2m[at _ (C:\Users\premnar
+vekar\Downloads\Gravix\Code\fro
+ntend\node_modules\tailwindcss\
+dist\lib.js:3:1377)][0m
+    [2m[at $e (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:21:172)][0m
+    [2m[at un (C:\Users\premna
+rvekar\Downloads\Gravix\Code\fr
+ontend\node_modules\tailwindcss
+\dist\lib.js:38:294)][0m
+    [2m[at process.processTick
+sAndRejections (node:internal/p
+rocess/task_queues:105:5)][0m
+    [2m[at async cn (C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\node_modules\tailw
+indcss\dist\lib.js:38:631)][0m
+    [2m[at async Xr (C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\node_modules\@tail
+windcss\node\dist\index.js:10:3
+417)][0m
+
+> Build error occurred
+Error: Turbopack build failed 
+with 1 errors:
+./src/app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: C:
+\Users\premnarvekar\Downloads\G
+ravix\Code\frontend\src\app\glo
+bals.css:1:1: Cannot apply 
+unknown utility class 
+`bg-background`. Are you using 
+CSS modules or similar and 
+missing `@reference`? https://t
+ailwindcss.com/docs/functions-a
+nd-directives#reference-directi
+ve
+    at Input.error (node_module
+s/postcss/lib/input.js:135:16) 
+[C:\Users\premnarvekar\Download
+s\Gravix\Code\frontend\.next\bu
+ild\chunks\node_modules_fe693df
+6._.js:4651:22]
+    at Root.error (node_modules
+/postcss/lib/node.js:146:32) [C
+:\Users\premnarvekar\Downloads\
+Gravix\Code\frontend\.next\buil
+d\chunks\node_modules_fe693df6.
+_.js:928:38]
+    [at Object.Once (C:\Users\p
+remnarvekar\Downloads\Gravix\Co
+de\frontend\node_modules\@tailw
+indcss\postcss\dist\index.js:10
+:6911)]
+    [at process.processTicksAnd
+Rejections (node:internal/proce
+ss/task_queues:105:5)]
+    at async 
+LazyResult.runAsync (node_modul
+es/postcss/lib/lazy-result.js:2
+93:11) [C:\Users\premnarvekar\D
+ownloads\Gravix\Code\frontend\.
+next\build\chunks\node_modules_
+fe693df6._.js:6206:21]
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\.next\build\chunks
+\[root-of-the-server]__51225daf
+._.js:146:36]
+    at async run (turbopack:///
+[turbopack-node]/ipc/evaluate.t
+s:92:23) [C:\Users\premnarvekar
+\Downloads\Gravix\Code\frontend
+\.next\build\chunks\[root-of-th
+e-server]__974941ed._.js:443:31
+]
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css 
+[Client Component Browser]
+    ./src/app/layout.tsx 
+[Server Component]
+
+
+    at async transform (turbopa
+ck:///[turbopack-node]/transfor
+ms/postcss.ts:70:34) [C:\Users\
+premnarvekar\Downloads\Gravix\C
+ode\frontend\.next\build\chunks
+\[root-of-the-server]__51225daf
+._.js:146:36])
+    at async run (turbopack:///
+[turbopack-node]/ipc/evaluate.t
+s:92:23) [C:\Users\premnarvekar
+\Downloads\Gravix\Code\frontend
+\.next\build\chunks\[root-of-th
+e-server]__974941ed._.js:443:31
+])

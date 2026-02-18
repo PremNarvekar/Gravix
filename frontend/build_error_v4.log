@@ -1,0 +1,58 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+node.exe : ΓÜá The 
+"middleware" file convention 
+is deprecated. Please use 
+"proxy" instead. Learn more: ht
+tps://nextjs.org/docs/messages/
+middleware-to-proxy
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (ΓÜá The "mi  
+  ddle...leware-to-proxy:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 15.6s
+  Running TypeScript ...
+Failed to compile.
+
+./src/hooks/useTracker.ts:82:45
+Type error: Object literal may 
+only specify known properties, 
+and 'distanceFilter' does not 
+exist in type 
+'PositionOptions'.
+
+[0m [90m 80 |[39m           
+      }[33m,[39m
+ [90m 81 |[39m               
+  (error) [33m=>[39m console
+[33m.[39merror(error)[33m,[3
+9m
+[31m[1m>[22m[39m[90m 82 
+|[39m                 { 
+enableHighAccuracy[33m:[39m 
+[36mtrue[39m[33m,[39m 
+distanceFilter[33m:[39m 
+[35m5[39m }
+ [90m    |[39m               
+                              
+[31m[1m^[22m[39m
+ [90m 83 |[39m             
+)[33m;[39m
+ [90m 84 |[39m         }
+ [90m 85 |[39m[0m
+Next.js build worker exited 
+with code: 1 and signal: null

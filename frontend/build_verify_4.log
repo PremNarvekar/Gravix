@@ -1,0 +1,82 @@
+﻿
+> frontend@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+node.exe : ΓÜá The 
+"middleware" file convention 
+is deprecated. Please use 
+"proxy" instead. Learn more: ht
+tps://nextjs.org/docs/messages/
+middleware-to-proxy
+At C:\Program 
+Files\nodejs\npm.ps1:29 char:3
++   & $NODE_EXE $NPM_CLI_JS 
+$args
++   
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          :  
+   NotSpecified: (ΓÜá The "mi  
+  ddle...leware-to-proxy:Str   
+ ing) [], RemoteException
+    + FullyQualifiedErrorId :  
+   NativeCommandError
+ 
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 24.1s
+  Running TypeScript ...
+Failed to compile.
+
+./src/app/activity/page.tsx:17:
+100
+Type error: Property 'weight' 
+does not exist on type 'User'.
+
+[0m [90m 15 |[39m     
+[36mconst[39m router 
+[33m=[39m 
+useRouter()[33m;[39m
+ [90m 16 |[39m     
+[36mconst[39m user 
+[33m=[39m useAuthStore((s) 
+[33m=>[39m 
+s[33m.[39muser)[33m;[39m
+[31m[1m>[22m[39m[90m 17 
+|[39m     [36mconst[39m { 
+isTracking[33m,[39m 
+currentPos[33m,[39m 
+route[33m,[39m 
+stats[33m,[39m 
+startTracking[33m,[39m 
+stopTracking } [33m=[39m useT
+racker(user[33m?[39m[33m.[3
+9mweight [33m||[39m 
+[35m70[39m)[33m;[39m
+ [90m    |[39m               
+                               
+                               
+                       
+[31m[1m^[22m[39m
+ [90m 18 |[39m     
+[36mconst[39m 
+[activityType[33m,[39m 
+setActivityType] [33m=[39m us
+eState[33m<[39m[32m'run'[39
+m [33m|[39m [32m'walk'[39m 
+[33m|[39m [32m'cycling'[39m
+[33m>[39m([32m'run'[39m)[3
+3m;[39m
+ [90m 19 |[39m     
+[36mconst[39m 
+[isPaused[33m,[39m 
+setIsPaused] [33m=[39m useSta
+te([36mfalse[39m)[33m;[39m
+ [90m 20 |[39m     
+[36mconst[39m 
+[isSaving[33m,[39m 
+setIsSaving] [33m=[39m useSta
+te([36mfalse[39m)[33m;[39m
+[0m
+Next.js build worker exited 
+with code: 1 and signal: null
